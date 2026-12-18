@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today's Path of Exile Labyrinths</title>
+  <style>
+    :root { --bg:#f2f0ec; --ink:#1d1d1f; --muted:#6b6b70; color-scheme: light dark; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#17171a; --ink:#eeeeef; --muted:#9a9aa0; } }
+    * { box-sizing: border-box; }
+    body { margin:0; padding:2rem 1rem; background:var(--bg); color:var(--ink);
+           font-family: Georgia, "Times New Roman", serif; }
+    header { max-width:960px; margin:0 auto 1.5rem; }
+    h1 { margin:0; font-size:2rem; font-weight:600; }
+    #date { margin:.25rem 0 0; color:var(--muted); }
+    #gallery { max-width:960px; margin:0 auto; display:grid; gap:12px;
+               grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); }
+    #gallery canvas { width:100%; height:auto; display:block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Today's Path of Exile Labyrinths</h1>
+    <p id="date"></p>
+  </header>
+  <main id="gallery"></main>
+  <script src="labyrinth.js"></script>
+</body>
+</html>
