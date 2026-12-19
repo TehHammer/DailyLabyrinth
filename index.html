@@ -9,7 +9,7 @@
     @media (prefers-color-scheme: dark) { :root { --bg:#17171a; --ink:#eeeeef; --muted:#9a9aa0; } }
     * { box-sizing: border-box; }
     body { margin:0; padding:1.5rem 0 0; background:var(--bg); color:var(--ink);
-           font-family: Georgia, "Times New Roman", serif; }
+           font-family: Arial, Arial, sans-serif; }
     header { padding:0 1rem; margin-bottom:1rem; }
     h1 { margin:0; font-size:2rem; font-weight:600; }
     #date { margin:.25rem 0 0; color:var(--muted); }
@@ -28,6 +28,7 @@
     <input type="date" id="picker">
     <button type="button" id="next" aria-label="Next day">&rarr;</button>  </header>
   <main id="gallery"></main>
+  <script src="shortest_paths.js"></script>
   <script src="lab_data.js"></script>
   <script src="image_builder.js"></script>
   <script src="images.js"></script>
