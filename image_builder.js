@@ -322,7 +322,6 @@ async function getCanvas(labIndex, key) {
   var shortestPathRooms = [];
   for (var room of rooms)
   {
-    console.log(room);
     // skip connections for Izaro rooms
     if (room.izaro > 0) continue;
     if (room.place === 1) shortestPathRooms = [];
@@ -353,9 +352,6 @@ async function getCanvas(labIndex, key) {
       var xOffsetTemp = xOffset + 103 * 4 * room.slot;
       var _start = [startPoint[0] + xOffsetTemp + (room.x * 103), startPoint[1] + yOffset + (room.y * 128)];
       var _end = [endPoint[0] + xOffsetTemp + (connectedRoom.x * 103), endPoint[1] + yOffset + (connectedRoom.y * 128)];
-
-      console.log(shortestPaths.some(_sp => _sp.roomName === "*" || _sp.roomName === room.name));
-      console.log(room.section);
 
       var spIndex = shortestPaths.findIndex(_sp =>
         _sp.layoutId === room.section
