@@ -146,7 +146,7 @@ function generate(seed, tier) {
     const [area, name] = choices.length ? G.world[choices[tinyPick((tier + 4 * n.row) * 0x13d + seed, choices.length)]] : [null, null];
     return { index, slot: n.slot, place: n.place, x: l[2], y: l[3], links: n.links, area, name,
       secrets: n.secrets.map(([s, num]) => ({ id: S[s][0], number: num })), izaro: n.izaro,
-      doors: G.exits[`${area}|${n.links.length}`] ?? null };
+    doors: G.exits[`${area}|${n.links.length}`] ?? null, section: l[0] };
   });
 }
 // </lab-generator>
