@@ -1,6 +1,6 @@
 // --- Build the page -----------------------------------------------------
 
-const gallery = document.getElementById("labimage");
+const labimage = document.getElementById("labimage");
 const picker = document.getElementById("picker");
 const dateLabel = document.getElementById("date");
 const styleSelect = document.getElementById("style");
