@@ -195,6 +195,7 @@ async function getCanvas(labIndex, key) {
   await waitFor(() => is_loaded);
   
   var rooms = generate(key, labIndex);
+  // console.log(rooms);
   const canvas = document.createElement("canvas");
   canvas.width = WIDTH;
   canvas.height = HEIGHT;
@@ -212,7 +213,9 @@ async function getCanvas(labIndex, key) {
       labText = "MERCILESS LAB";
       break;
   }
-  drawString(ctx, labText, 48, 'white', WIDTH / 2, 50);
+  drawString(ctx, labText, 35, 'white', WIDTH / 2, 35);
+  const weapon = ['Two-handed mace', 'Sword and shield', 'Two swords'][tinyPick(labIndex * 0x13d + key, 3)];
+  drawString(ctx, weapon, 20, 'white', WIDTH / 2, 65);
   let previousRooms = [];
   // x: 0 = 129
   // x 0.5 = 51.5

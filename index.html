@@ -10,27 +10,43 @@
     * { box-sizing: border-box; }
     body { margin:0; padding:1.5rem 0 0; background:var(--bg); color:var(--ink);
            font-family: Arial, Arial, sans-serif; }
-    header { padding:0 1rem; margin-bottom:1rem; }
+    header { padding:0 1rem; margin-bottom:1rem;display:flex;justify-content:center; }
     h1 { margin:0; font-size:2rem; font-weight:600; }
     #date { margin:.25rem 0 0; color:var(--muted); }
-    label { margin-right:.5rem; color:var(--muted); }
-    #picker { font:inherit; color:var(--ink); background:transparent;
+    #picker { font:inherit; font-size:2rem; color:var(--ink); background:transparent;
               border:1px solid var(--muted); border-radius:4px; padding:.25rem .5rem; }
-    #gallery { display:grid; gap:4px; grid-template-columns:repeat(2, 1fr); }
-    #gallery canvas { width:100%; height:auto; display:block; }
+    #controls { display:grid; grid-template-columns:1fr auto 1fr; align-items:center;
+                padding:0 1rem; }
+    #divpicker { grid-column:2; display:flex; justify-content:center; }
+    #style { grid-column:3; justify-self:end; margin-right:10vw;
+         font:inherit; font-size:2rem; color:var(--ink);
+         background:transparent; border:1px solid var(--muted);
+         border-radius:4px; padding:.5rem .75rem; }
+    #labimage { display:flex;justify-content:center; }
+    #labimage canvas { width:80%; height:auto; display:block; }
   </style>
 </head>
 <body>
   <header>
-    <h1>PoE Lab</h1>
-    <label for="picker">Date</label>
-    <button type="button" id="prev" aria-label="Previous day">&larr;</button>
-    <input type="date" id="picker">
-    <button type="button" id="next" aria-label="Next day">&rarr;</button>  </header>
-  <main id="gallery"></main>
-  <script src="shortest_paths.js"></script>
-  <script src="lab_data.js"></script>
-  <script src="image_builder.js"></script>
-  <script src="images.js"></script>
+    <h1>Daily Labyrinth</h1>
+  </header>
+  <div id="controls">
+    <div id="divpicker">
+      <button type="button" id="prev" aria-label="Previous day">&larr;</button>
+      <input type="date" id="picker">
+      <button type="button" id="next" aria-label="Next day">&rarr;</button>
+    </div>
+    <select id="style">
+      <option value=1>Normal Lab</option>
+      <option value=2>Cruel Lab</option>
+      <option value=3>Merciless Lab</option>
+      <option value=4 selected>Uber Lab</option>
+    </select>
+  </div>
+  <main id="labimage"></main>
+    <script src="shortest_paths.js"></script>
+    <script src="lab_data.js"></script>
+    <script src="image_builder.js"></script>
+    <script src="images.js"></script>
 </body>
 </html>
