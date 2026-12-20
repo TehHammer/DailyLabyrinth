@@ -8,19 +8,26 @@
     :root { --bg:#f2f0ec; --ink:#1d1d1f; --muted:#6b6b70; color-scheme: light dark; }
     @media (prefers-color-scheme: dark) { :root { --bg:#17171a; --ink:#eeeeef; --muted:#9a9aa0; } }
     * { box-sizing: border-box; }
-    body { margin:0; padding:1.5rem 0 0; background:var(--bg); color:var(--ink);
-           font-family: Arial, Arial, sans-serif; }
+    body {
+      margin:0; padding:1.5rem 0 0; background:var(--bg); color:var(--ink);
+      font-family: Arial, Arial, sans-serif;
+      background-image: url("textures/Ascendancy_Wallpaper6648x3740.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      min-height: 100vh;
+    }
     header { padding:0 1rem; margin-bottom:1rem;display:flex;justify-content:center; }
-    h1 { margin:0; font-size:2rem; font-weight:600; }
+    h1 { margin:0; font-size:4rem; font-weight:600; }
     #date { margin:.25rem 0 0; color:var(--muted); }
-    #picker { font:inherit; font-size:2rem; color:var(--ink); background:transparent;
+    #picker { font:inherit; font-size:2rem; color:var(--ink); background:#222222;
               border:1px solid var(--muted); border-radius:4px; padding:.25rem .5rem; }
     #controls { display:grid; grid-template-columns:1fr auto 1fr; align-items:center;
                 padding:0 1rem; }
     #divpicker { grid-column:2; display:flex; justify-content:center; }
     #style { grid-column:3; justify-self:end; margin-right:10vw;
          font:inherit; font-size:2rem; color:var(--ink);
-         background:transparent; border:1px solid var(--muted);
+         background:#222222; border:1px solid var(--muted);
          border-radius:4px; padding:.5rem .75rem; }
     #labimage { display:flex;justify-content:center; }
     #labimage canvas { width:80%; height:auto; display:block; }
